@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Thay đường dẫn ./assets/banner.png bằng ảnh bạn đã upload lên repo -->
-  <img src="./assets/banner.png" alt="Banner" width="100%" style="border-radius: 10px;" />
+  <img src="./ban.png" alt="Banner" width="100%" style="border-radius: 10px;" />
 
   <h1>Hi there, I'm usercode-admin 👋</h1>
   <p><b>Pentesting • Embedded Systems • RF Security • Network Research</b></p>
